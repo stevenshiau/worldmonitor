@@ -1,0 +1,2253 @@
+{
+  "app": {
+    "title": "全球觀測站",
+    "description": "具備 AI 洞察力的全球情勢分析"
+  },
+  "countryBrief": {
+    "identifying": "正在辨識國家...",
+    "locating": "正在定位區域...",
+    "limitedCoverage": "覆蓋範圍有限",
+    "instabilityIndex": "動盪指數",
+    "notTracked": "未追蹤 — {{country}} 不在 CII 第一梯隊清單中",
+    "intelBrief": "情資簡報",
+    "generatingBrief": "正在生成情資簡報...",
+    "topNews": "頭條新聞",
+    "activeSignals": "活躍信號",
+    "timeline": "7 日時間軸",
+    "predictionMarkets": "預測市場",
+    "loadingMarkets": "正在載入預測市場...",
+    "infrastructure": "基礎設施曝險",
+    "briefUnavailable": "無法提供 AI 簡報 — 請在設定中設定 GROQ_API_KEY。",
+    "cached": "已存快取",
+    "fresh": "即時",
+    "noMarkets": "該國無活躍市場。",
+    "loadingIndex": "正在載入指數...",
+    "components": {
+      "unrest": "社會動盪",
+      "conflict": "武裝衝突",
+      "security": "安全威脅",
+      "information": "資訊流"
+    },
+    "signals": {
+      "protests": "抗爭示威",
+      "militaryAir": "軍機",
+      "militarySea": "軍艦",
+      "outages": "網路中斷",
+      "earthquakes": "地震",
+      "displaced": "流離失所者",
+      "climate": "氣候壓力",
+      "conflictEvents": "衝突事件",
+      "activeStrikes": "活躍罷工/襲擊",
+      "aviationDisruptions": "機場延誤",
+      "gpsJammingZones": "GPS 干擾區"
+    },
+    "timeAgo": {
+      "m": "{{count}} 分鐘前",
+      "h": "{{count}} 小時前",
+      "d": "{{count}} 天前"
+    },
+    "infra": {
+      "pipeline": "管線",
+      "cable": "海底電纜",
+      "datacenter": "資料中心",
+      "base": "軍事基地",
+      "nuclear": "核能設施",
+      "port": "港口"
+    },
+    "levels": {
+      "critical": "危急",
+      "high": "高",
+      "elevated": "升高",
+      "moderate": "中度",
+      "normal": "正常",
+      "low": "低"
+    },
+    "trends": {
+      "rising": "上升",
+      "falling": "下降",
+      "stable": "穩定"
+    },
+    "militaryActivity": "軍事活動",
+    "economicIndicators": "經濟指標",
+    "ownFlights": "本國航班",
+    "foreignFlights": "外國航班",
+    "navalVessels": "海軍艦艇",
+    "foreignPresence": "外國部署",
+    "nearestBases": "最近軍事基地",
+    "noBasesNearby": "600 公里內無鄰近基地。",
+    "noInfrastructure": "600 公里內未發現關鍵基礎設施。",
+    "noGeometry": "無幾何數據可用於基礎設施關聯。",
+    "noSignals": "近期無高嚴重性信號。",
+    "assessmentUnavailable": "無法提供評估。",
+    "noNews": "近期無特定國家的報導。",
+    "noIndicators": "無特定國家的指標可用。",
+    "nearbyPorts": "鄰近港口",
+    "detected": "已偵測",
+    "notDetected": "無",
+    "ciiUnavailable": "該國無 CII 分數。",
+    "chips": {
+      "criticalNews": "緊急新聞",
+      "protests": "抗爭",
+      "militaryAir": "軍用航空",
+      "navalVessels": "海軍艦艇",
+      "outages": "停電/斷網",
+      "aisDisruptions": "AIS 中斷",
+      "satelliteFires": "衛星偵測火災",
+      "temporalAnomalies": "時間異常",
+      "cyberThreats": "網路威脅",
+      "earthquakes": "地震",
+      "displaced": "人口流離失所",
+      "climateStress": "氣候壓力",
+      "conflictEvents": "衝突事件",
+      "activeStrikes": "活躍襲擊",
+      "doNotTravel": "不宜前往",
+      "reconsiderTravel": "重新考慮前往",
+      "exerciseCaution": "提高警惕",
+      "advisory": "旅遊建議",
+      "activeSirens": "防空警報中",
+      "sirens24h": "24 小時內警報",
+      "aviationDisruptions": "航空中斷",
+      "gpsJammingZones": "GPS 干擾區"
+    },
+    "fallback": {
+      "instabilityIndex": "**動盪指數：{{score}}/100** ({{level}}, {{trend}})",
+      "protestsDetected": "偵測到 {{count}} 起活躍抗爭",
+      "aircraftTracked": "追蹤到 {{count}} 架軍機",
+      "vesselsTracked": "追蹤到 {{count}} 艘軍艦",
+      "internetOutages": "{{count}} 處網路中斷",
+      "recentEarthquakes": "{{count}} 起近期地震",
+      "stockIndex": "股票指數：{{value}}",
+      "recentHeadlines": "**近期標題：**",
+      "activeStrikes": "偵測到 {{count}} 起活躍襲擊"
+    }
+  },
+  "header": {
+    "world": "世界",
+    "tech": "科技",
+    "live": "直播",
+    "search": "搜尋",
+    "settings": "設定",
+    "sources": "來源",
+    "copyLink": "複製連結",
+    "downloadApp": "下載 App",
+    "fullscreen": "全螢幕",
+    "pinMap": "將地圖固定在頂部",
+    "selectRegion": "選擇區域",
+    "viewOnGitHub": "在 GitHub 上查看",
+    "filterSources": "過濾來源...",
+    "sourcesEnabled": "已啟用 {{enabled}}/{{total}}",
+    "finance": "金融",
+    "toggleTheme": "切換深色/淺色模式",
+    "panelDisplayCaption": "選擇儀表板上要顯示的面板",
+    "tabGeneral": "一般",
+    "tabPanels": "面板",
+    "tabSources": "來源",
+    "languageLabel": "語言",
+    "sourceRegionAll": "全部",
+    "sourceRegionWorldwide": "全球",
+    "sourceRegionUS": "美國",
+    "sourceRegionMiddleEast": "中東",
+    "sourceRegionAfrica": "非洲",
+    "sourceRegionLatAm": "拉丁美洲",
+    "sourceRegionAsiaPacific": "亞太地區",
+    "sourceRegionEurope": "歐洲",
+    "sourceRegionTopical": "專題",
+    "sourceRegionIntel": "情資",
+    "sourceRegionTechNews": "科技新聞",
+    "sourceRegionAiMl": "AI 與機器學習",
+    "sourceRegionStartupsVc": "新創與創投",
+    "sourceRegionRegionalTech": "區域生態系統",
+    "sourceRegionDeveloper": "開發者",
+    "sourceRegionCybersecurity": "網路安全",
+    "sourceRegionTechPolicy": "政策與研究",
+    "sourceRegionTechMedia": "媒體與播客",
+    "sourceRegionMarkets": "市場與分析",
+    "sourceRegionFixedIncomeFx": "固定收益與外匯",
+    "sourceRegionCommodities": "大宗商品",
+    "sourceRegionCryptoDigital": "加密貨幣與數位資產",
+    "sourceRegionCentralBanks": "央行與經濟",
+    "sourceRegionDeals": "交易與企業",
+    "sourceRegionFinRegulation": "金融法規",
+    "sourceRegionGulfMena": "海灣國家與中東",
+    "filterPanels": "過濾面板...",
+    "resetLayout": "重置佈局",
+    "panelCatCore": "核心",
+    "panelCatIntelligence": "情資",
+    "panelCatRegionalNews": "區域新聞",
+    "panelCatMarketsFinance": "市場與金融",
+    "panelCatTopical": "專題",
+    "panelCatDataTracking": "數據與追蹤",
+    "panelCatTechAi": "科技與 AI",
+    "panelCatStartupsVc": "新創與創投",
+    "panelCatSecurityPolicy": "安全與政策",
+    "panelCatMarkets": "市場",
+    "panelCatFixedIncomeFx": "固定收益與外匯",
+    "panelCatCommodities": "大宗商品",
+    "panelCatCryptoDigital": "加密貨幣與數位",
+    "panelCatCentralBanks": "央行與經濟",
+    "panelCatDeals": "交易與機構",
+    "panelCatGulfMena": "海灣國家與中東",
+    "panelCatTradePolicy": "貿易政策"
+  },
+  "panels": {
+    "liveNews": "即時新聞",
+    "markets": "市場",
+    "map": "全球情勢",
+    "techMap": "全球科技",
+    "techHubs": "熱門科技中心",
+    "status": "系統狀態",
+    "insights": "AI 洞察",
+    "strategicPosture": "AI 戰略態勢",
+    "cii": "國家動盪度",
+    "strategicRisk": "戰略風險概覽",
+    "intel": "情資摘要",
+    "gdeltIntel": "即時情資 (GDELT)",
+    "cascade": "基礎設施連鎖影響",
+    "politics": "世界新聞",
+    "us": "美國",
+    "europe": "歐洲",
+    "middleeast": "中東",
+    "africa": "非洲",
+    "latam": "拉丁美洲",
+    "asia": "亞太",
+    "energy": "能源與資源",
+    "gov": "政府",
+    "thinktanks": "智庫",
+    "polymarket": "預測市場",
+    "commodities": "大宗商品",
+    "economic": "經濟指標",
+    "tradePolicy": "貿易政策",
+    "supplyChain": "供應鏈",
+    "finance": "金融",
+    "tech": "科技",
+    "crypto": "加密貨幣",
+    "heatmap": "板塊熱圖",
+    "ai": "AI/ML",
+    "layoffs": "裁員追蹤",
+    "monitors": "我的監控",
+    "satelliteFires": "火情偵測",
+    "macroSignals": "市場雷達",
+    "etfFlows": "BTC ETF 追蹤",
+    "stablecoins": "穩定幣",
+    "deduction": "情勢推演",
+    "ucdpEvents": "武裝衝突事件",
+    "giving": "全球慈善捐贈",
+    "displacement": "UNHCR 難民追蹤",
+    "climate": "氣候異常",
+    "populationExposure": "受影響人口",
+    "securityAdvisories": "安全旅遊建議",
+    "orefSirens": "以色列警報",
+    "telegramIntel": "Telegram 情資",
+    "startups": "新創與創投",
+    "vcblogs": "VC 洞察與專欄",
+    "regionalStartups": "全球新創新聞",
+    "unicorns": "獨角獸追蹤",
+    "accelerators": "加速器與 Demo Days",
+    "security": "網路安全",
+    "policy": "AI 政策與法規",
+    "regulation": "AI 法規儀表板",
+    "hardware": "半導體與硬體",
+    "cloud": "雲端與基礎設施",
+    "dev": "開發者社群",
+    "github": "GitHub 趨勢",
+    "ipo": "IPO 與 SPAC",
+    "funding": "融資與創投",
+    "producthunt": "Product Hunt",
+    "events": "科技活動",
+    "serviceStatus": "服務狀態",
+    "techReadiness": "科技就緒指數",
+    "gccInvestments": "GCC 海灣投資",
+    "geoHubs": "地緣政治樞紐",
+    "liveWebcams": "即時網路攝影機",
+    "gulfEconomies": "海灣經濟體",
+    "gulfIndices": "海灣指數",
+    "gulfCurrencies": "海灣貨幣",
+    "gulfOil": "海灣石油"
+  },
+  "commands": {
+    "prefixes": {
+      "map": "地圖",
+      "panel": "面板",
+      "brief": "簡報"
+    },
+    "categories": {
+      "navigate": "導覽",
+      "layers": "圖層",
+      "panels": "面板",
+      "view": "視圖",
+      "actions": "動作",
+      "country": "國家"
+    },
+    "regions": {
+      "global": "全球視圖",
+      "mena": "中東與北非",
+      "eu": "歐洲",
+      "asia": "亞太",
+      "america": "美洲",
+      "africa": "非洲",
+      "latam": "拉丁美洲",
+      "oceania": "大洋洲"
+    },
+    "tips": {
+      "map": "輸入國家名稱以在地圖上飛往該處",
+      "panel": "輸入面板名稱以捲動至該處",
+      "brief": "輸入國家名稱以獲取情資簡報",
+      "layers": "輸入 \"military\" 或 \"finance\" 以套用圖層預設集",
+      "time": "輸入 \"1h\", \"24h\", 或 \"7d\" 以過濾時間",
+      "settings": "輸入 \"dark mode\", \"settings\", 或 \"fullscreen\"",
+      "mapExample": "伊朗",
+      "panelExample": "新聞",
+      "briefExample": "簡報 中國",
+      "layersExample": "軍事圖層",
+      "timeExample": "24h",
+      "settingsExample": "深色模式"
+    },
+    "keywords": {
+      "military": "軍事",
+      "finance": "金融",
+      "infrastructure": "基礎設施",
+      "intelligence": "情資",
+      "news": "新聞",
+      "dark": "深色",
+      "light": "淺色",
+      "settings": "設定",
+      "fullscreen": "全螢幕",
+      "refresh": "重新整理"
+    },
+    "labels": {
+      "layers": {
+        "military": "顯示軍事圖層",
+        "finance": "顯示金融圖層",
+        "infra": "顯示基礎設施圖層",
+        "intel": "顯示情資圖層",
+        "all": "啟用所有圖層",
+        "none": "隱藏所有圖層",
+        "minimal": "最小化圖層 (僅衝突與熱點)"
+      },
+      "layer": {
+        "ais": "切換 AIS 船隻追蹤",
+        "flights": "切換軍用航班",
+        "conflicts": "切換衝突區域",
+        "hotspots": "切換情資熱點",
+        "protests": "切換抗爭與動盪",
+        "cables": "切換海底電纜",
+        "pipelines": "切換管線",
+        "nuclear": "切換核能設施",
+        "bases": "切換軍事基地",
+        "fires": "切換衛星偵測火災",
+        "weather": "切換天氣疊加",
+        "cyber": "切換網路威脅",
+        "displacement": "切換流離失所流向",
+        "climate": "切換氣候異常",
+        "outages": "切換網路中斷",
+        "tradeRoutes": "切換貿易航線"
+      },
+      "view": {
+        "dark": "切換至深色模式",
+        "light": "切換至淺色模式",
+        "fullscreen": "切換全螢幕",
+        "settings": "開啟設定",
+        "refresh": "重新整理所有數據"
+      },
+      "time": {
+        "1h": "顯示過去 1 小時的事件",
+        "6h": "顯示過去 6 小時的事件",
+        "24h": "顯示過去 24 小時的事件",
+        "48h": "顯示過去 48 小時的事件",
+        "7d": "顯示過去 7 天的事件"
+      }
+    }
+  },
+  "modals": {
+    "search": {
+      "placeholder": "搜尋或輸入指令...",
+      "hint": "搜尋 • 國家 • 圖層 • 面板 • 導覽 • 設定",
+      "placeholderTech": "搜尋或輸入指令...",
+      "hintTech": "搜尋 • 公司 • AI 實驗室 • 圖層 • 導覽 • 設定",
+      "placeholderFinance": "搜尋或輸入指令...",
+      "hintFinance": "搜尋 • 交易所 • 市場 • 圖層 • 導覽 • 設定",
+      "recent": "最近的搜尋",
+      "empty": "搜尋數據或執行指令",
+      "noResults": "查無結果",
+      "commands": "指令",
+      "results": "結果",
+      "navigate": "導覽",
+      "select": "選擇",
+      "close": "關閉",
+      "types": {
+        "country": "國家",
+        "news": "新聞",
+        "hotspot": "熱點",
+        "market": "市場",
+        "prediction": "預測",
+        "conflict": "衝突",
+        "base": "軍事基地",
+        "pipeline": "管線",
+        "cable": "海底電纜",
+        "datacenter": "資料中心",
+        "earthquake": "地震",
+        "outage": "網路中斷",
+        "nuclear": "核能站點",
+        "irradiator": "輻照裝置",
+        "techcompany": "科技公司",
+        "ailab": "AI 實驗室",
+        "startup": "新創公司",
+        "techevent": "科技活動",
+        "techhq": "科技總部",
+        "accelerator": "加速器"
+      }
+    },
+    "signal": {
+      "title": "情資發現",
+      "soundAlerts": "聲音警報",
+      "dismiss": "關閉",
+      "confidence": "信心度",
+      "country": "國家：",
+      "scoreChange": "分數變化：",
+      "instabilityLevel": "動盪等級：",
+      "primaryDriver": "主導因素：",
+      "location": "地點：",
+      "eventTypes": "事件類型：",
+      "eventCount": "事件數量：",
+      "eventCountValue": "24 小時內有 {{count}} 起事件",
+      "source": "來源：",
+      "countriesAffected": "受影響國家：",
+      "impactLevel": "影響等級：",
+      "focalPoints": "關聯焦點",
+      "newsCorrelation": "新聞關聯性",
+      "viewOnMap": "在地圖上查看",
+      "whyItMatters": "重要原因：",
+      "action": "行動建議：",
+      "note": "備註：",
+      "suppress": "隱藏此術語",
+      "suppressed": "已隱藏",
+      "predictionLeading": "預測市場領先",
+      "newsLeading": "新聞領先",
+      "silentDivergence": "無聲背離",
+      "velocitySpike": "傳播速度激增",
+      "keywordSpike": "關鍵字激增",
+      "convergence": "趨勢匯聚",
+      "triangulation": "多方驗證",
+      "flowDrop": "供應流中斷",
+      "flowPriceDivergence": "供應/價格背離",
+      "geoConvergence": "地理匯聚",
+      "marketMove": "市場波動解釋",
+      "sectorCascade": "產業連鎖反應",
+      "militarySurge": "軍事活動激增"
+    },
+    "story": {
+      "generating": "正在生成故事...",
+      "close": "關閉",
+      "shareTitle": "分享故事",
+      "save": "儲存",
+      "whatsapp": "WhatsApp",
+      "twitter": "X",
+      "linkedin": "LinkedIn",
+      "copyLink": "連結",
+      "saved": "已儲存！",
+      "copied": "已複製！",
+      "opening": "正在開啟...",
+      "error": "生成故事失敗。"
+    },
+    "mobileWarning": {
+      "title": "行動裝置檢視",
+      "description": "您正在查看簡化版的行動裝置版本，重點關注中東與北非區域並啟用了基本圖層。",
+      "tip": "提示：使用視圖按鈕 (GLOBAL/US/MENA) 切換區域。點擊標記查看詳情。",
+      "dontShowAgain": "不再顯示",
+      "gotIt": "知道了"
+    },
+    "downloadBanner": {
+      "title": "提供桌面版",
+      "description": "具備原生性能、安全的本地金鑰儲存及離線地圖功能。",
+      "macSilicon": "macOS (Apple Silicon)",
+      "macIntel": "macOS (Intel)",
+      "windows": "Windows (.exe)",
+      "linux": "Linux (.AppImage)",
+      "showAllPlatforms": "顯示所有平台",
+      "showLess": "隱藏部分",
+      "dismiss": "關閉"
+    },
+    "runtimeConfig": {
+      "title": "桌面版配置",
+      "alertTitle": {
+        "configured": "桌面設定已完成",
+        "needsKeys": "設定 API 金鑰以解鎖功能",
+        "some": "部分功能需要 API 金鑰"
+      },
+      "openSettings": "開啟設定",
+      "skipSetup": "跳過設定 — 購買 World Monitor 授權即可解鎖所有功能。加入候補名單以獲取早期訪問權限。",
+      "summary": {
+        "desktop": "桌面模式",
+        "web": "網頁模式 (唯讀，伺服器管理憑據)",
+        "secrets": "已設定本地祕鑰",
+        "available": "項功能可用"
+      },
+      "status": {
+        "ready": "就緒",
+        "staged": "暫存",
+        "needsKeys": "需要金鑰",
+        "invalid": "無效",
+        "missing": "缺失",
+        "valid": "有效",
+        "looksInvalid": "看似無效"
+      },
+      "placeholder": {
+        "setSecret": "設定祕鑰",
+        "staged": "已暫存 (點擊 OK 儲存)"
+      },
+      "help": {
+        "URLHAUS_AUTH_KEY": "用於 URLhaus 和 ThreatFox API。",
+        "OTX_API_KEY": "網路威脅圖層的可選增強來源。",
+        "ABUSEIPDB_API_KEY": "惡意 IP 信譽的可選增強來源。",
+        "FINNHUB_API_KEY": "即時股票報價與市場數據。",
+        "NASA_FIRMS_API_KEY": "火情資訊資源管理系統 (FIRMS)。",
+        "OLLAMA_API_URL": "例如 http://127.0.0.1:11434 (Ollama) — OpenAI 相容端點。",
+        "OLLAMA_MODEL": "例如 llama3.1:8b — 用於摘要的模型標籤。"
+      }
+    },
+    "settingsWindow": {
+      "validating": "正在驗證 API 金鑰...",
+      "saved": "設定已儲存",
+      "failed": "儲存失敗：{{error}}",
+      "verifyFailed": "已儲存經驗證的金鑰。失敗：{{errors}}",
+      "verboseOn": "詳細日誌記錄開啟 (已儲存)",
+      "verboseOff": "詳細日誌記錄關閉 (已儲存)",
+      "invokeFail": "執行 {{command}} 失敗。請檢查桌面日誌。",
+      "openLogs": "已開啟日誌資料夾",
+      "openApiLog": "已開啟 API 日誌",
+      "sidecarError": "無法連接到 Sidecar 以切換詳細模式",
+      "noTraffic": "尚無記錄流量。",
+      "sidecarUnreachable": "無法連接到 Sidecar。",
+      "logCleared": "日誌已清除。",
+      "worldMonitor": {
+        "tabLabel": "World Monitor",
+        "heroTitle": "一把金鑰，搞定一切。",
+        "heroDescription": "單一 World Monitor 授權可取代您需要自行配置的所有 API 金鑰和 LLM 供應商。AI 摘要、即時情資、市場數據、衝突追蹤、火災偵測、衛星影像 — 全部預先整合，無需繁瑣設定。",
+        "apiKey": {
+          "title": "授權金鑰",
+          "placeholder": "wm_xxxxxxxxxxxxxxxxxxxxxxxx",
+          "description": "貼上您的授權金鑰以立即解鎖所有數據源與 AI 功能。",
+          "statusValid": "已授權",
+          "statusMissing": "無授權"
+        },
+        "dividerOr": "或",
+        "register": {
+          "title": "預約您的名額",
+          "description": "我們即將推出 World Monitor 授權。現在加入候補名單，早期成員可獲得優先權及創始成員優惠價。",
+          "emailPlaceholder": "your@email.com",
+          "submitBtn": "加入候補名單",
+          "submitting": "正在提交...",
+          "success": "您已在名單中！我們將優先通知您。",
+          "alreadyRegistered": "您已經在候補名單上了。",
+          "error": "註冊失敗。請再試一次。",
+          "invalidEmail": "請輸入有效的電子郵件地址。"
+        },
+        "byokTitle": "或自行準備金鑰 (BYOK)",
+        "byokDescription": "偏好完全控制？前往 API 金鑰和 LLM 分頁以單獨配置每個數據源和 AI 供應商。"
+      },
+      "table": {
+        "time": "時間",
+        "method": "方法",
+        "path": "路徑",
+        "status": "狀態",
+        "duration": "時長"
+      }
+    },
+    "countryIntel": {
+      "identifying": "正在辨識國家...",
+      "locating": "正在定位區域...",
+      "instabilityIndex": "動盪指數",
+      "protests": "抗爭示威",
+      "militaryAircraft": "軍機",
+      "militaryVessels": "軍艦",
+      "outages": "網路中斷",
+      "earthquakes": "地震",
+      "loadingIndex": "正在載入指數...",
+      "loadingMarkets": "正在載入預測市場...",
+      "generatingBrief": "正在生成情資簡報...",
+      "cached": "已存快取",
+      "fresh": "即時",
+      "noMarkets": "未發現預測市場",
+      "predictionMarkets": "預測市場",
+      "unavailable": "無法提供 AI 簡報 — 請在設定中設定 GROQ_API_KEY。"
+    }
+  },
+  "components": {
+    "webcams": {
+      "expand": "展開",
+      "paused": "攝影機已暫停",
+      "pausedIdle": "攝影機已暫停 — 移動滑鼠以恢復",
+      "regions": {
+        "iran": "伊朗衝突",
+        "all": "全部",
+        "mideast": "中東",
+        "europe": "歐洲",
+        "americas": "美洲",
+        "asia": "亞洲"
+      }
+    },
+    "positiveNewsFeed": {
+      "noStories": "此類別尚無故事"
+    },
+    "goodThingsDigest": {
+      "noStories": "目前無故事可用",
+      "summarizing": "摘要中..."
+    },
+    "progressCharts": {
+      "noData": "無進度數據可用"
+    },
+    "monitor": {
+      "placeholder": "關鍵字 (以逗號分隔)",
+      "add": "+ 新增監控",
+      "addKeywords": "新增關鍵字以監控新聞",
+      "noMatches": "{{count}} 篇文章中無匹配項",
+      "showingMatches": "顯示 {{total}} 個匹配項中的 {{count}} 個",
+      "match": "匹配",
+      "matches": "匹配"
+    },
+    "regulation": {
+      "dashboard": "AI 法規儀表板",
+      "timeline": "時間軸",
+      "deadlines": "截止期限",
+      "regulations": "法規",
+      "countries": "國家",
+      "recentActions": "近期監管行動 (過去 12 個月)",
+      "upcomingDeadlines": "即將到來的合規期限",
+      "activeRegulations": "生效中法規",
+      "proposedRegulations": "擬議中法規",
+      "globalLandscape": "全球監管格局",
+      "emptyActions": "近期無監管行動",
+      "emptyDeadlines": "未來 12 個月內無合規期限",
+      "keyProvisions": "關鍵條款",
+      "learnMore": "深入了解",
+      "active": "生效中",
+      "proposed": "擬議中",
+      "updated": "已更新",
+      "actionsCount": "{{count}} 項行動",
+      "deadlinesCount": "{{count}} 個期限",
+      "days": "天",
+      "activeCount": "生效中法規 ({{count}})",
+      "proposedCount": "擬議中法規 ({{count}})",
+      "moreProvisions": "還有 {{count}} 項...",
+      "source": "來源",
+      "stances": {
+        "strict": "嚴格",
+        "moderate": "適度",
+        "permissive": "寬鬆",
+        "undefined": "未定義"
+      }
+    },
+    "economic": {
+      "indicators": "指標",
+      "oil": "石油",
+      "gov": "政府",
+      "noData": "無經濟數據可用",
+      "noOilData": "無石油數據可用",
+      "noOilMetrics": "無石油指標可用。請新增 EIA_API_KEY 以啟用。",
+      "noSpending": "近期無政府採購案",
+      "awards": "決標案",
+      "noIndicatorData": "尚未有指標數據 - FRED 可能正在載入",
+      "fredKeyMissing": "需要 FRED API 金鑰 — 請在設定中新增以啟用經濟指標",
+      "noOilDataRetry": "石油數據暫時不可用 - 將重試",
+      "vsPreviousWeek": "較上週",
+      "in": "於",
+      "centralBanks": "中央銀行",
+      "noBisData": "BIS 數據暫時不可用 - 將重試",
+      "policyRate": "政策利率",
+      "exchangeRate": "匯率",
+      "creditToGdp": "信貸 / GDP",
+      "realEer": "實質有效匯率",
+      "change": "變化",
+      "cut": "降息",
+      "hike": "升息",
+      "hold": "按兵不動"
+    },
+    "supplyChain": {
+      "chokepoints": "關鍵瓶頸",
+      "shipping": "運費指數",
+      "minerals": "關鍵礦產",
+      "noChokepoints": "瓶頸數據載入中...",
+      "noShipping": "運費數據不可用",
+      "noMinerals": "礦產數據載入中...",
+      "fredKeyMissing": "運費數據需要 FRED API 金鑰 — 請在設定中新增。瓶頸與礦產數據無需金鑰。",
+      "upstreamUnavailable": "供應鏈數據暫時不可用 — 顯示緩存數據",
+      "spikeAlert": "偵測到激增 — 費率顯著高於 52 週平均值 (週)",
+      "warnings": "個警告",
+      "aisDisruptions": "個 AIS 中斷",
+      "mineral": "礦產",
+      "topProducers": "主要生產國",
+      "risk": "風險",
+      "sources": "FRED / NGA / USGS"
+    },
+    "tradePolicy": {
+      "restrictions": "貿易限制",
+      "tariffs": "關稅",
+      "flows": "貿易流",
+      "barriers": "貿易壁壘",
+      "noRestrictions": "無活躍貿易限制",
+      "noTariffData": "無關稅數據可用",
+      "noFlowData": "無貿易流數據可用",
+      "noBarriers": "無貿易壁壘報告",
+      "apiKeyMissing": "需要 WTO API 金鑰 — 請在設定中新增",
+      "upstreamUnavailable": "WTO 數據暫時不可用 — 顯示緩存數據",
+      "appliedRate": "實施稅率",
+      "boundRate": "約束稅率",
+      "exports": "出口",
+      "imports": "進口",
+      "yoyChange": "年增率 (YoY)",
+      "highTariff": "高",
+      "moderateTariff": "中",
+      "lowTariff": "低"
+    },
+    "gdelt": {
+      "empty": "此主題近期無相關報導"
+    },
+    "geoHubs": {
+      "tooltip": "<strong>地緣政治活躍樞紐</strong><br>顯示新聞活動最頻繁的區域。<br><br><em>樞紐類型：</em><br>• 🏛️ 首都 — 各國首都與政治中心<br>• ⚔️ 衝突區 — 活躍戰爭或衝突地區<br>• ⚓ 戰略要地 — 地緣瓶頸與關鍵區域<br>• 🏢 國際組織 — UN, NATO, IAEA 等<br><br><em>活躍等級：</em><br>• <span style=\"color: #ff4444\">高</span> — 即時新聞或 70 分以上<br>• <span style=\"color: #ff8844\">提升</span> — 40-69 分<br>• <span style=\"color: #888\">低</span> — 40 分以下<br><br>點擊樞紐以在地圖上縮放。",
+      "noActive": "無活躍的地緣政治樞紐",
+      "story": "故事",
+      "stories": "故事",
+      "infoTooltip": "<strong>地緣政治活躍樞紐</strong><br>顯示新聞活動最頻繁的區域。<br><br><em>樞紐類型：</em><br>• 🏛️ 首都 — 各國首都與政治中心<br>• ⚔️ 衝突區 — 活躍戰爭或衝突地區<br>• ⚓ 戰略要地 — 地緣瓶頸與關鍵區域<br>• 🏢 國際組織 — UN, NATO, IAEA 等<br><br><em>活躍等級：</em><br>• <span style=\"color: {{highColor}}\">高</span> — 即時新聞或 70 分以上<br>• <span style=\"color: {{elevatedColor}}\">提升</span> — 40-69 分<br>• <span style=\"color: {{lowColor}}\">低</span> — 40 分以下<br><br>點擊樞紐以在地圖上縮放。"
+    },
+    "techHubs": {
+      "tooltip": "<strong>科技中心活躍度</strong><br>顯示科技新聞活動最頻繁的中心。<br><br><em>活躍等級：</em><br>• <span style=\"color: #00ff88\">高</span> — 即時新聞或 50 分以上<br>• <span style=\"color: #ffc800\">提升</span> — 20-49 分<br>• <span style=\"color: #888\">低</span> — 20 分以下<br><br>點擊中心以在地圖上縮放。",
+      "noActive": "無活躍的科技中心",
+      "infoTooltip": "<strong>科技中心活躍度</strong><br>顯示科技新聞活動最頻繁的中心。<br><br><em>活躍等級：</em><br>• <span style=\"color: {{highColor}}\">高</span> — 即時新聞或 50 分以上<br>• <span style=\"color: {{elevatedColor}}\">提升</span> — 20-49 分<br>• <span style=\"color: {{lowColor}}\">低</span> — 20 分以下<br><br>點擊中心以在地圖上縮放。"
+    },
+    "predictions": {
+      "tooltip": "<strong>預測市場</strong><br>真金白銀的預測市場：<br><ul><li>價格反映群眾的機率估計</li><li>交易量越高 = 信號越可靠</li><li>側重於地緣政治與時事</li></ul>來源：Polymarket (polymarket.com)",
+      "error": "載入預測失敗",
+      "yes": "是",
+      "no": "否",
+      "vol": "交易量",
+      "closes": "關閉時間"
+    },
+    "stablecoins": {
+      "pegHealth": "脫鉤風險狀態",
+      "supplyVolume": "供應量與交易量",
+      "unavailable": "穩定幣數據暫時不可用",
+      "token": "代幣",
+      "mcap": "市值",
+      "vol24h": "24h 交易量",
+      "chg24h": "24h 變化"
+    },
+    "status": {
+      "dataFeeds": "數據饋送",
+      "apiStatus": "API 狀態",
+      "storage": "儲存",
+      "systemStatus": "系統狀態",
+      "updatedJustNow": "剛剛更新",
+      "updatedAt": "更新於 {{time}}",
+      "storageUnavailable": "儲存資訊不可用"
+    },
+    "playback": {
+      "toggleMode": "切換播放模式",
+      "live": "直播",
+      "historicalPlayback": "歷史回放",
+      "close": "關閉",
+      "skipToStart": "跳至開始",
+      "previous": "上一個",
+      "next": "下一個",
+      "skipToEnd": "跳至最後"
+    },
+    "pizzint": {
+      "title": "五角大廈披薩指數",
+      "defcon": "防禦等級 {{level}} (DEFCON)",
+      "updated": "更新於 {{timeAgo}}",
+      "tensionsTitle": "地緣政治緊張局勢",
+      "source": "來源：",
+      "statusClosed": "已關閉",
+      "statusSpike": "突增",
+      "statusHigh": "高度活躍",
+      "statusElevated": "升溫",
+      "statusNominal": "名義",
+      "statusQuiet": "平靜",
+      "justNow": "剛剛",
+      "minutesAgo": "{{m}} 分鐘前",
+      "hoursAgo": "{{h}} 小時前",
+      "defconLabels": {
+        "1": "一觸即發 - 最大限度戒備",
+        "2": "步調加快 - 武裝部隊準備就緒",
+        "3": "全面動員 - 提高部隊就緒程度",
+        "4": "保持警戒 - 增加情資觀察",
+        "5": "常規戒備 - 最低戒備"
+      }
+    },
+    "strategicPosture": {
+      "elapsed": "耗時：{{elapsed}} 秒",
+      "clickToView": "在地圖上查看 {{name}}",
+      "clickToViewMap": "在地圖上查看",
+      "refresh": "重新整理",
+      "units": {
+        "fighters": "戰鬥機",
+        "tankers": "加油機",
+        "awacs": "預警機",
+        "recon": "偵察機",
+        "transport": "運輸機",
+        "bombers": "轟炸機",
+        "drones": "無人機",
+        "aircraft": "飛機",
+        "carriers": "航空母艦",
+        "destroyers": "驅逐艦",
+        "frigates": "巡防艦",
+        "submarines": "潛艦",
+        "patrol": "巡邏艇",
+        "auxiliary": "補給艦",
+        "navalVessels": "海軍艦艇"
+      },
+      "infoTooltip": "<strong>評估方法</strong><p>按戰區統計軍機與海軍艦艇數量。</p><ul><li><strong>正常：</strong> 基準活動</li><li><strong>提升：</strong> 高於閾值 (50+ 架飛機)</li><li><strong>危急：</strong> 高度集中 (100+ 架飛機)</li></ul><p><strong>打擊能力：</strong> 加油機 + 預警機 + 戰鬥機數量足以支援持續作戰。</p>",
+      "scanningTheaters": "正在掃描戰區",
+      "positions": "飛機位置",
+      "navalVesselsLoading": "海軍艦艇",
+      "theaterAnalysis": "戰區分析",
+      "connectingStreams": "正在連接 ADS-B 與 AIS 實時串流...",
+      "initialLoadNote": "首次載入需要 30-60 秒以累積追蹤數據",
+      "acquiringData": "正在獲取數據",
+      "acquiringDesc": "正在連接 ADS-B 網絡以獲取軍事飛行數據。首次載入可能需要 30-60 秒。",
+      "openSkyAdsb": "OpenSky ADS-B",
+      "aisVesselStream": "AIS 船隻串流",
+      "retryNow": "立即重試",
+      "feedRateLimited": "饋送頻率限制",
+      "rateLimitedDesc": "OpenSky API 有請求限制。面板將在幾分鐘後自動重試，或您現在可以手動重試。",
+      "rateLimitedTip": "提示：尖峰時段 (UTC 12:00-20:00) 通常會有較嚴格的限制。",
+      "tryAgain": "再試一次",
+      "badges": {
+        "critical": "危急",
+        "elevated": "提升",
+        "normal": "正常"
+      },
+      "trendStable": "穩定",
+      "domains": {
+        "air": "空域",
+        "sea": "海域"
+      },
+      "strike": "打擊",
+      "staleWarning": "使用緩存數據 — 實時饋送暫時不可用",
+      "updated": "更新於：",
+      "theaters": {
+        "iran-theater": "伊朗戰區",
+        "taiwan-theater": "台灣海峽",
+        "baltic-theater": "波羅的海戰區",
+        "blacksea-theater": "黑海",
+        "korea-theater": "朝鮮半島",
+        "south-china-sea": "南海",
+        "east-med-theater": "東地中海",
+        "israel-gaza-theater": "以色列/加薩",
+        "yemen-redsea-theater": "葉門/紅海"
+      }
+    },
+    "countryBrief": {
+      "shareLink": "分享連結",
+      "shareStory": "分享故事",
+      "printPdf": "列印 / PDF",
+      "exportData": "匯出數據",
+      "sourceRef": "來源 [{{n}}]"
+    },
+    "relatedAssets": {
+      "pipeline": "管線",
+      "cable": "電纜",
+      "datacenter": "資料中心",
+      "base": "基地",
+      "nuclear": "核能"
+    },
+    "community": {
+      "joinDiscussion": "加入討論",
+      "openDiscussion": "開啟討論",
+      "dontShowAgain": "不再顯示"
+    },
+    "threatLabels": {
+      "critical": "危急",
+      "high": "高",
+      "medium": "中",
+      "low": "低",
+      "info": "資訊"
+    },
+    "deckgl": {
+      "zoomIn": "放大",
+      "zoomOut": "縮小",
+      "resetView": "重置視圖",
+      "legend": {
+        "title": "圖例",
+        "startupHub": "新創中心",
+        "techHQ": "科技總部",
+        "accelerator": "加速器",
+        "cloudRegion": "雲端區域",
+        "datacenter": "資料中心",
+        "stockExchange": "證券交易所",
+        "financialCenter": "金融中心",
+        "centralBank": "中央銀行",
+        "commodityHub": "大宗商品樞紐",
+        "waterway": "水道",
+        "highAlert": "高度警戒",
+        "elevated": "警惕提升",
+        "monitoring": "監控中",
+        "base": "基地",
+        "nuclear": "核能",
+        "ciiLow": "低 (0–30)",
+        "ciiNormal": "正常 (31–50)",
+        "ciiElevated": "提升 (51–65)",
+        "ciiHigh": "高 (66–80)",
+        "ciiCritical": "危急 (81–100)"
+      },
+      "layerGuide": "圖層指南",
+      "layersTitle": "圖層",
+      "timeAll": "全部",
+      "views": {
+        "global": "全球",
+        "americas": "美洲",
+        "mena": "中東與北非",
+        "europe": "歐洲",
+        "asia": "亞太",
+        "latam": "拉丁美洲",
+        "africa": "非洲",
+        "oceania": "大洋洲"
+      },
+      "layers": {
+        "startupHubs": "新創中心",
+        "techHQs": "科技公司總部",
+        "accelerators": "加速器",
+        "cloudRegions": "雲端區域",
+        "aiDataCenters": "AI 資料中心",
+        "underseaCables": "海底電纜",
+        "internetOutages": "網路中斷",
+        "cyberThreats": "網路威脅",
+        "techEvents": "科技活動",
+        "naturalEvents": "自然事件",
+        "fires": "火災",
+        "intelHotspots": "情資熱點",
+        "conflictZones": "衝突區域",
+        "militaryBases": "軍事基地",
+        "nuclearSites": "核能站點",
+        "gammaIrradiators": "伽馬輻照裝置",
+        "spaceports": "太空港",
+        "pipelines": "管線",
+        "militaryActivity": "軍事活動",
+        "shipTraffic": "船隻流量",
+        "flightDelays": "航班延誤",
+        "protests": "抗爭示威",
+        "ucdpEvents": "武裝衝突事件",
+        "displacementFlows": "難民流向",
+        "climateAnomalies": "氣候異常",
+        "weatherAlerts": "天氣警報",
+        "strategicWaterways": "戰略水道",
+        "economicCenters": "經濟中心",
+        "criticalMinerals": "關鍵礦產",
+        "stockExchanges": "證券交易所",
+        "financialCenters": "金融中心",
+        "centralBanks": "中央銀行",
+        "commodityHubs": "大宗商品樞紐",
+        "gulfInvestments": "GCC 海灣投資",
+        "tradeRoutes": "貿易航線",
+        "iranAttacks": "伊朗攻擊事件",
+        "gpsJamming": "GPS 干擾",
+        "ciiChoropleth": "CII 動盪度",
+        "dayNight": "晝夜區分",
+        "geopoliticalBoundaries": "地緣政治邊界",
+        "positiveEvents": "正面事件",
+        "kindness": "善舉事件",
+        "happiness": "世界幸福指數",
+        "speciesRecovery": "物種恢復",
+        "renewableInstallations": "清潔能源"
+      },
+      "tooltip": {
+        "earthquake": "地震",
+        "militaryAircraft": "軍用飛機",
+        "vesselCluster": "船隻群組",
+        "vessels": "艘船隻",
+        "flightCluster": "航班群組",
+        "aircraft": "架飛機",
+        "protest": "抗爭",
+        "protestsCount": "{{count}} 起抗爭",
+        "techHQsCount": "{{count}} 間科技總部",
+        "techEventsCount": "{{count}} 場科技活動",
+        "dataCentersCount": "{{count}} 個資料中心",
+        "underseaCable": "海底電纜",
+        "pipeline": "管線",
+        "conflictZone": "衝突區域",
+        "naturalEvent": "自然事件",
+        "financialCenter": "金融中心",
+        "port": "港口",
+        "disruption": "中斷",
+        "advisory": "建議",
+        "repairShip": "維修船",
+        "internetOutage": "網路中斷",
+        "medium": "中",
+        "news": "新聞",
+        "undisclosed": "未公開",
+        "stake": "持股"
+      },
+      "layerHelp": {
+        "title": "地圖圖層指南",
+        "labels": {
+          "countries": "國家",
+          "timeRecent": "1H/6H/24H",
+          "timeExtended": "7D/30D/全部",
+          "sanctions": "制裁",
+          "shipping": "航運"
+        },
+        "sections": {
+          "techEcosystem": "科技生態系統",
+          "infrastructure": "基礎設施",
+          "naturalEconomic": "自然與經濟",
+          "financeCore": "金融核心",
+          "infrastructureRisk": "基礎設施與風險",
+          "macroContext": "宏觀背景",
+          "timeFilter": "時間過濾 (右上方)",
+          "geopolitical": "地緣政治",
+          "militaryStrategic": "軍事與戰略",
+          "transport": "交通運輸",
+          "labels": "標籤",
+          "overlays": "疊加與標籤"
+        },
+        "descriptions": {
+          "techStartupHubs": "主要新創生態系統 (舊金山, 紐約, 倫敦等)",
+          "techCloudRegions": "AWS, Azure, GCP 資料中心區域",
+          "techHQs": "主要科技公司總部",
+          "techAccelerators": "Y Combinator, Techstars, 500 Startups 地點",
+          "infraCables": "主要海底光纖電纜 (網路骨幹)",
+          "infraDatacenters": "AI 計算集群 (10,000+ GPU)",
+          "infraOutages": "網路斷網與服務中斷",
+          "naturalEventsTech": "地震、風暴、火災 (可能影響資料中心)",
+          "weatherAlerts": "嚴峻天氣警報",
+          "economicCenters": "證券交易所與中央銀行",
+          "countriesOverlay": "國家名稱顯示",
+          "financeExchanges": "按市場層級劃分的全球主要交易所",
+          "financeCenters": "全球與區域金融中心",
+          "financeCentralBanks": "全球貨幣政策機構",
+          "financeCommodityHubs": "關鍵交易所、港口與精煉樞紐",
+          "financeCables": "與市場基礎設施相關的主要海底光纖路線",
+          "financePipelines": "影響能源市場的油氣管線路線",
+          "financeOutages": "可能影響市場操作的網路中斷",
+          "financeCyberThreats": "金融基礎設施周邊的安全事件",
+          "macroWaterways": "大宗商品航運的戰略瓶頸",
+          "weatherAlertsMarket": "具有市場相關性的嚴峻天氣事件",
+          "naturalEventsMacro": "地震、火災、洪水與其他自然破壞",
+          "timeRecent": "將時間數據過濾至最近幾小時",
+          "timeExtended": "顯示過去一週、一個月或所有時間的數據",
+          "geoConflicts": "活躍戰爭區域 (烏克蘭、加薩等) 及其邊界",
+          "geoHotspots": "緊張地區 — 根據新聞活動等級標示顏色",
+          "geoSanctions": "受美國/歐盟/聯合國經濟制裁的國家",
+          "geoProtests": "公民抗爭、遊行示威 (時間過濾)",
+          "militaryBases": "美/北約、中國、俄羅斯軍事設施 (150+)",
+          "militaryNuclear": "核電廠、濃縮設施、武器設施",
+          "militaryIrradiators": "工業用伽馬輻照設施",
+          "militaryActivity": "軍機與軍艦實時追蹤",
+          "infraCablesFull": "主要海底光纖電纜 (20 條骨幹路線)",
+          "infraPipelinesFull": "油氣管線 (北溪, TAPI 等)",
+          "infraDatacentersFull": "僅顯示 AI 計算集群 (>=10,000 GPU)",
+          "transportShipping": "透過 AIS 的實時船隻追蹤",
+          "transportDelays": "機場延誤與停飛令 (FAA)",
+          "naturalEventsFull": "地震 (USGS) + 風暴、火災、火山、洪水 (NASA EONET)",
+          "firesFull": "活躍野火與火災範圍 (NASA FIRMS)",
+          "climateAnomalies": "溫度與降水異常",
+          "waterwaysLabels": "戰略瓶頸標籤",
+          "geoUcdpEvents": "烏普薩拉衝突數據計畫武裝衝突事件",
+          "geoDisplacement": "難民與流離失所人口流動模式",
+          "militarySpaceports": "火箭發射場與太空設施",
+          "infraCyberThreats": "網路攻擊與安全事件",
+          "mineralsFull": "戰略礦藏與採礦地點",
+          "techCyberThreats": "網路攻擊與安全事件",
+          "techEvents": "主要科技會議與活動",
+          "techFires": "科技基礎設施附近的活躍野火",
+          "financeGulfInvestments": "GCC 主權財富基金投資與外國直接投資 (FDI)",
+          "tradeRoutes": "連接各港口與戰略瓶頸的全球主要航線",
+          "dayNight": "實時顯示晝夜區域的太陽終端線",
+          "geoBoundaries": "非軍事區、停火線與爭議邊界",
+          "ciiChoropleth": "國家動盪指數熱圖 — 按 CII 分數標色 (綠色=穩定, 紅色=危急)"
+        },
+        "notes": {
+          "timeAffects": "受影響項目：地震、天氣、抗爭、斷網"
+        }
+      }
+    },
+    "cii": {
+      "shareStory": "分享故事",
+      "noSignals": "未偵測到動盪信號",
+      "infoTooltip": "<strong>評估方法</strong><ul><li><strong>社會動盪 (U)</strong>：民事混亂與抗爭</li><li><strong>衝突 (C)</strong>：武裝衝突強度</li><li><strong>安全 (S)</strong>：領土上空的軍事飛行/艦艇</li><li><strong>資訊 (I)</strong>：新聞傳播速度與焦點關聯</li><li>戰略位置熱點加成</li></ul><em>U:C:S:I 數值顯示各成分得分。焦點偵測將新聞實體與地圖信號關聯以確保評分準確。</em>"
+    },
+    "insights": {
+      "noStories": "尚無重大新聞或多來源故事",
+      "step": "步驟 {{step}}/{{total}}",
+      "waitingForData": "正在等待新聞數據...",
+      "rankingStories": "正在對重要故事進行排名...",
+      "analyzingSentiment": "正在分析情緒...",
+      "generatingBrief": "正在生成全球簡報...",
+      "infoTooltip": "<strong>AI 驅動分析</strong><br>• <strong>全球簡報</strong>: AI 摘要 (Groq/OpenRouter)<br>• <strong>情緒分析</strong>: 新聞語調分析<br>• <strong>傳播速度</strong>: 快速傳播的故事<br>• <strong>關鍵焦點</strong>: 關聯新聞實體與地圖信號 (軍事, 抗爭, 斷網)<br><em>僅限桌面版 • 由 Llama 3.3 與焦點偵測技術驅動</em>",
+      "settingsTitle": "設定",
+      "sectionMap": "地圖",
+      "sectionAi": "AI 分析",
+      "sectionStreaming": "串流",
+      "streamQualityLabel": "影片品質",
+      "streamQualityDesc": "設定所有直播串流的品質 (低畫質可節省頻寬)",
+      "globeRenderQualityLabel": "地球渲染品質",
+      "globeRenderQualityDesc": "控制地球畫布解析度。高數值在 4K 螢幕下更清晰，但可能讓 GPU 過載。",
+      "globeRenderScaleOptions": {
+        "auto": "自動 (裝置預設)",
+        "1": "節能 (1x)",
+        "1_5": "清晰 (1.5x)",
+        "2": "4K (2x)",
+        "3": "極致 (3x)"
+      },
+      "mapFlashLabel": "實時事件閃爍",
+      "mapFlashDesc": "當有重大新聞到達時在圖上閃爍位置",
+      "aiFlowTitle": "設定",
+      "aiFlowCloudLabel": "雲端 AI (Groq & OpenRouter)",
+      "aiFlowCloudDesc": "將標題發送到雲端進行 AI 摘要 (推薦)",
+      "aiFlowBrowserLabel": "瀏覽器本地模型",
+      "aiFlowBrowserDesc": "在瀏覽器中本地執行 AI",
+      "aiFlowBrowserWarn": "將下載約 250 MB 的模型數據到您的瀏覽器",
+      "aiFlowOllamaCta": "想要完全本地化的 AI？",
+      "aiFlowOllamaCtaDesc": "下載桌面 App 以支援 Ollama",
+      "aiFlowDownloadDesktop": "下載桌面 App →",
+      "aiFlowStatusActive": "雲端 AI 活躍",
+      "aiFlowStatusCloudAndBrowser": "雲端 AI + 瀏覽器模型活躍",
+      "aiFlowStatusBrowserOnly": "僅瀏覽器模型",
+      "aiFlowStatusDisabled": "未啟用 AI 供應商",
+      "insightsDisabledTitle": "AI 分析已禁用",
+      "insightsDisabledHint": "透過地圖標頭的設定齒輪啟用供應商",
+      "sectionPanels": "面板",
+      "badgeAnimLabel": "徽章動畫",
+      "badgeAnimDesc": "面板標頭更新徽章的動畫效果",
+      "sectionIntelligence": "情資",
+      "headlineMemoryLabel": "標題記憶",
+      "headlineMemoryDesc": "記住已看過的標題以突出顯示新故事",
+      "streamAlwaysOnLabel": "保持直播串流執行",
+      "streamAlwaysOnDesc": "防止直播攝影機和新聞在閒置時自動暫停。推薦用於第二螢幕或監控牆。禁用 (Eco) 可節省 CPU/頻寬。"
+    },
+    "cascade": {
+      "noImpacts": "未偵測到國家受影響",
+      "filters": {
+        "cables": "電纜",
+        "pipelines": "管線",
+        "ports": "港口",
+        "chokepoints": "瓶頸"
+      },
+      "filterType": {
+        "cable": "電纜",
+        "pipeline": "管線",
+        "port": "港口",
+        "chokepoint": "瓶頸",
+        "country": "國家"
+      },
+      "selectPrompt": "選擇 {{type}}...",
+      "analyzeImpact": "分析影響",
+      "impactLevels": {
+        "critical": "危急",
+        "high": "高",
+        "medium": "中",
+        "low": "低"
+      },
+      "capacityPercent": "{{percent}}% 容量",
+      "noCountryImpacts": "未偵測到國家受影響",
+      "alternativeRoutes": "替代路線",
+      "countriesAffected": "受影響國家 ({{count}})",
+      "links": "連結",
+      "selectInfrastructureHint": "選擇基礎設施以模擬連鎖影響",
+      "infoTooltip": "<strong>連鎖影響分析</strong> 模擬基礎設施依賴關係：<ul><li>海底電纜、管線、港口、戰略瓶頸</li><li>選擇設施以模擬故障</li><li>顯示受影響國家與容量損失</li><li>識別冗餘路線</li></ul>數據源自 TeleGeography 及產業報告。"
+    },
+    "strategicRisk": {
+      "noRisks": "未偵測到顯著風險",
+      "levels": {
+        "critical": "危急",
+        "elevated": "提升",
+        "moderate": "中度",
+        "low": "低"
+      },
+      "trend": "趨勢",
+      "trends": {
+        "escalating": "持續升溫",
+        "deEscalating": "趨於緩和",
+        "stable": "穩定"
+      },
+      "insufficientData": "數據不足",
+      "unableToAssess": "無法評估風險等級。",
+      "enableDataSources": "請啟用數據源以開始監控。",
+      "requiredDataSources": "必要數據源",
+      "optionalSources": "選擇性來源",
+      "enableCoreFeeds": "啟用核心饋送",
+      "waitingForData": "正在等待數據...",
+      "refresh": "重新整理",
+      "learningMode": "學習模式 - 距數據可靠還需 {{minutes}} 分鐘",
+      "noData": "無數據",
+      "enable": "啟用",
+      "convergenceMetric": "匯聚度",
+      "ciiDeviation": "CII 偏離度",
+      "infraEvents": "設施事件",
+      "highAlerts": "高度警報",
+      "topRisks": "主要風險",
+      "recentAlerts": "近期警報 ({{count}})",
+      "updated": "更新於：{{time}}",
+      "time": {
+        "justNow": "剛剛",
+        "minutesAgo": "{{count}} 分鐘前",
+        "hoursAgo": "{{count}} 小時前"
+      },
+      "infoTooltip": "<strong>評估方法</strong> 綜合評分 (0-100)，權重如下：<ul><li>50% 國家動盪度 (前 5 名加權)</li><li>30% 地理匯聚區</li><li>20% 基礎設施事件</li></ul>每 5 分鐘自動刷新一次。"
+    },
+    "techEvents": {
+      "loading": "正在載入科技活動...",
+      "noEvents": "無活動可顯示",
+      "showOnMap": "在地圖上顯示",
+      "moreInfo": "更多資訊",
+      "retry": "重試",
+      "upcoming": "即將到來",
+      "conferences": "會議",
+      "earnings": "財報發布",
+      "all": "全部",
+      "conferencesCount": "{{count}} 場會議",
+      "onMap": "地圖上顯示 {{count}} 個",
+      "techmemeEvents": "Techmeme 活動 ↗",
+      "today": "今天",
+      "soon": "即將"
+    },
+    "techReadiness": {
+      "internetUsers": "網路用戶",
+      "mobileSubscriptions": "行動裝置用戶",
+      "rdSpending": "研發支出",
+      "fetchingData": "正在獲取世界銀行數據",
+      "internetUsersIndicator": "網路用戶數",
+      "mobileSubscriptionsIndicator": "行動裝置用戶數",
+      "broadbandAccess": "寬頻接取",
+      "rdExpenditure": "研發支出",
+      "analyzingCountries": "正在分析 200+ 個國家...",
+      "source": "來源：世界銀行",
+      "updated": "更新於：{{date}}",
+      "infoTooltip": "<strong>全球科技就緒度</strong><br>基於世界銀行數據的綜合評分 (0-100)：<br><br><strong>顯示指標：</strong><br>🌐 網路用戶 (% 總人口)<br>📱 行動裝置用戶 (每 100 人)<br>🔬 研發支出 (% GDP)<br><br><strong>權重：</strong> 研發 (35%), 網路 (30%), 寬頻 (20%), 行動裝置 (15%)<br><br><em>— = 無近期數據</em><br><em>來源：世界銀行公開數據 (2019-2024)</em>"
+    },
+    "populationExposure": {
+      "noData": "無曝險數據可用",
+      "totalAffected": "總受影響人數",
+      "affectedCount": "{{count}} 人受影響",
+      "radiusKm": "{{km}} 公里半徑",
+      "infoTooltip": "<strong>受影響人口估計</strong> 估計事件影響半徑內的人口。基於 WorldPop 國家人口密度數據。<ul><li>衝突：50 公里半徑</li><li>地震：100 公里半徑</li><li>洪水：100 公里半徑</li><li>野火：30 公里半徑</li></ul>"
+    },
+    "securityAdvisories": {
+      "loading": "正在獲取旅遊建議...",
+      "noMatching": "無符合此過濾條件的建議",
+      "critical": "危急",
+      "health": "健康",
+      "sources": "US State Dept, AU DFAT, UK FCDO, NZ MFAT, CDC, ECDC, WHO, 美國大使館",
+      "refresh": "重新整理",
+      "levels": {
+        "doNotTravel": "不宜前往",
+        "reconsider": "重新考慮前往",
+        "caution": "提高警惕",
+        "normal": "正常提醒",
+        "info": "資訊"
+      },
+      "time": {
+        "justNow": "剛剛",
+        "minutesAgo": "{{count}} 分鐘前",
+        "hoursAgo": "{{count}} 小時前",
+        "daysAgo": "{{count}} 天前"
+      },
+      "infoTooltip": "<strong>安全建議</strong><br>來自各國外交機構的旅遊建議與安全警報：<br><br><strong>來源：</strong><br>🇺🇸 美國國務院旅遊建議<br>🇦🇺 澳洲外交部 Smartraveller<br>🇬🇧 英國外交部旅遊建議<br>🇳🇿 紐西蘭外交部 SafeTravel<br><br><strong>等級：</strong><br>🟥 不宜前往<br>🟧 重新考慮前往<br>🟨 提高警惕<br>🟩 正常警戒"
+    },
+    "orefSirens": {
+      "checking": "正在檢查警報狀態...",
+      "noAlerts": "目前無警報 — 一切正常",
+      "notConfigured": "警報服務未配置",
+      "activeSirens": "{{count}} 個活躍警報",
+      "area": "區域",
+      "time": "時間",
+      "justNow": "剛剛",
+      "historyCount": "過去 24 小時內有 {{count}} 個警報",
+      "historySummary": "24 小時內 {{count}} 個警報 — {{waves}} 波",
+      "loadingHistory": "正在載入歷史記錄...",
+      "infoTooltip": "<strong>以色列警報</strong><br>來自以色列後方司令部的實時火箭與導彈警報。<br><br>數據每 10 秒抓取一次。紅色脈動指示燈表示警報正在響起。"
+    },
+    "satelliteFires": {
+      "noData": "無火情數據可用",
+      "region": "區域",
+      "fires": "火災數",
+      "high": "高強度",
+      "total": "總計",
+      "never": "從未",
+      "time": {
+        "justNow": "剛剛",
+        "minutesAgo": "{{count}} 分鐘前",
+        "hoursAgo": "{{count}} 小時前"
+      },
+      "infoTooltip": "NASA FIRMS VIIRS 衛星在監測區域偵測到的熱源點。高強度 = 亮度 >360K 且信心度 >80%。"
+    },
+    "ucdpEvents": {
+      "stateBased": "國家參與型",
+      "nonState": "非國家型",
+      "oneSided": "單方面暴力",
+      "country": "國家",
+      "deaths": "死亡人數",
+      "date": "日期",
+      "actors": "參與者",
+      "deathsCount": "{{count}} 人死亡",
+      "moreNotShown": "還有 {{count}} 個事件未顯示",
+      "noEvents": "此類別下無事件",
+      "infoTooltip": "<strong>武裝衝突事件</strong> 來自烏普薩拉大學 (UCDP) 的事件級衝突數據。<ul><li><strong>國家參與型</strong>：政府對抗叛軍團體</li><li><strong>非國家型</strong>：武裝團體對抗武裝團體</li><li><strong>單方面暴力</strong>：針對平民的暴力</li></ul>死亡人數顯示為最佳估計值 (低-高範圍)。已自動過濾 ACLED 重複項。"
+    },
+    "giving": {
+      "activityIndex": "活動指數",
+      "trend": "趨勢",
+      "estDailyFlow": "預估日流量",
+      "cryptoDaily": "每日加密捐贈",
+      "tabs": {
+        "platforms": "平台",
+        "categories": "類別",
+        "crypto": "加密貨幣",
+        "institutional": "機構"
+      },
+      "platform": "平台",
+      "dailyVol": "日交易量",
+      "velocity": "流動速度",
+      "freshness": "數據即時性",
+      "category": "類別",
+      "share": "佔比",
+      "trending": "趨勢",
+      "dailyInflow": "24h 入金",
+      "wallets": "錢包數",
+      "ofTotal": "% 總計",
+      "topReceivers": "主要收款方",
+      "oecdOda": "OECD 官方發展援助",
+      "cafIndex": "CAF 捐贈指數",
+      "candidGrants": "Candid 補助金",
+      "dataLag": "數據延遲",
+      "infoTooltip": "<strong>全球慈善捐贈指數</strong> 追蹤群眾募資平台與加密貨幣錢包的個人捐贈。<ul><li><strong>平台</strong>：GoFundMe, GlobalGiving, JustGiving 的活動抽樣</li><li><strong>加密貨幣</strong>：鏈上慈善錢包入金量 (Endaoment, Giving Block)</li><li><strong>機構</strong>：OECD ODA, CAF 世界捐贈指數, Candid 補助金</li></ul>指數具備方向性參考價值。結合了實時抽樣與已發布的年度報告。"
+    },
+    "displacement": {
+      "noData": "無數據",
+      "refugees": "難民",
+      "asylumSeekers": "尋求庇護者",
+      "idps": "境內流離失所者",
+      "total": "總計",
+      "origins": "來源國",
+      "hosts": "接收國",
+      "badges": {
+        "crisis": "危機",
+        "high": "高",
+        "elevated": "提升"
+      },
+      "country": "國家",
+      "status": "狀態",
+      "count": "人數",
+      "infoTooltip": "<strong>UNHCR 難民數據</strong> 來自聯合國難民署的難民、尋求庇護者與 IDP 計數。<ul><li><strong>來源國</strong>：人們逃離的國家</li><li><strong>接收國</strong>：收容難民的國家</li><li>危機標誌：>100 萬人 | 高：>50 萬人流離失所</li></ul>數據每年更新一次。授權條款：CC BY 4.0。"
+    },
+    "climate": {
+      "noAnomalies": "未偵測到顯著異常",
+      "zone": "區域",
+      "temp": "氣溫",
+      "precip": "降水",
+      "severityLabel": "嚴重程度",
+      "severity": {
+        "extreme": "極端",
+        "moderate": "中度",
+        "normal": "正常"
+      },
+      "infoTooltip": "<strong>氣候異常監控</strong> 與 30 天基準線相比的氣溫與降水偏差。數據源自 Open-Meteo (ERA5)。<ul><li><strong>極端</strong>：偏差 >5°C 或 >80mm/日</li><li><strong>中度</strong>：偏差 >3°C 或 >40mm/日</li></ul>監測 15 個易受衝突/災害影響的區域。"
+    },
+    "newsPanel": {
+      "close": "關閉",
+      "summarize": "摘要此面板",
+      "generatingSummary": "正在生成摘要...",
+      "summaryError": "無法生成摘要",
+      "summaryFailed": "摘要失敗",
+      "sources": "{{count}} 個來源",
+      "relatedAssetsNear": "{{location}} 附近的相關設施"
+    },
+    "export": {
+      "exportData": "匯出數據"
+    },
+    "runtimeConfig": {
+      "getApiKey": "獲取 API 金鑰"
+    },
+    "breakingNews": {
+      "critical": "緊急",
+      "high": "重大",
+      "dismiss": "關閉",
+      "enableNotifications": "啟用桌面通知"
+    },
+    "intelligenceFindings": {
+      "breakingAlerts": "突發警報",
+      "popupAlerts": "彈出新警報",
+      "badgeTitle": "情資發現",
+      "title": "情資發現",
+      "none": "近期無情資發現",
+      "monitoring": "監控中",
+      "scanning": "正在掃描關聯性與異常...",
+      "reviewRecommended": "{{count}} 項情資發現 - 建議審閱",
+      "count": "{{count}} 項情資發現",
+      "detected": "{{count}} 已偵測",
+      "critical": "{{count}} 危急",
+      "highPriority": "{{count}} 高優先級",
+      "hideFindings": "隱藏發現",
+      "more": "+{{count}} 更多發現",
+      "all": "所有情資發現 ({{count}})",
+      "priority": {
+        "critical": "危急",
+        "high": "高",
+        "medium": "中",
+        "low": "低"
+      },
+      "insights": {
+        "criticalDestabilization": "危急動盪 - 需立即關注",
+        "significantShift": "重大轉變 - 密切追蹤",
+        "developingSituation": "情勢發展中 - 觀察是否升級",
+        "convergence": "區域內多個事件匯聚",
+        "cascade": "基礎設施中斷擴散中",
+        "review": "審閱以獲取情境意識"
+      },
+      "time": {
+        "justNow": "剛剛",
+        "minutesAgo": "{{count}} 分鐘前",
+        "hoursAgo": "{{count}} 小時前",
+        "daysAgo": "{{count}} 天前"
+      }
+    },
+    "countryTimeline": {
+      "now": "現在",
+      "noEventsIn7Days": "7 天內無事件"
+    },
+    "gdeltIntel": {
+      "infoTooltip": "<strong>GDELT 情資</strong> 實時全球新聞監測：<ul><li>精心挑選的主題分類 (衝突, 網路等)</li><li>來自 100 多種語言的文章翻譯</li><li>每 15 分鐘更新一次</li></ul>來源：GDELT Project (gdeltproject.org)"
+    },
+    "telegramIntel": {
+      "infoTooltip": "來自受監控 Telegram OSINT 頻道的實時信號",
+      "loading": "正在連接 Telegram 轉發站...",
+      "empty": "無可用訊息",
+      "disabled": "Telegram 轉發尚未啟用",
+      "filterAll": "全部",
+      "filterBreaking": "重大新聞",
+      "filterConflict": "衝突",
+      "filterAlerts": "警報",
+      "filterOsint": "OSINT",
+      "filterPolitics": "政治",
+      "filterMiddleeast": "中東"
+    },
+    "investments": {
+      "infoTooltip": "沙烏地阿拉伯與阿聯對全球關鍵基礎設施的外國直接投資 (FDI) 資料庫。點擊任一列可飛往地圖上的對應資產。",
+      "searchPlaceholder": "搜尋資產、國家、實體...",
+      "allCountries": "所有國家",
+      "saudiArabia": "沙烏地阿拉伯",
+      "uae": "阿聯 (UAE)",
+      "allSectors": "所有產業",
+      "allEntities": "所有實體",
+      "allStatuses": "所有狀態",
+      "operational": "營運中",
+      "underConstruction": "建設中",
+      "announced": "已宣布",
+      "rumoured": "傳聞",
+      "divested": "已撤資",
+      "asset": "資產",
+      "country": "國家",
+      "sector": "產業",
+      "status": "狀態",
+      "investment": "投資額",
+      "year": "年度",
+      "noMatch": "無符合條件的投資項",
+      "undisclosed": "未公開",
+      "sectors": {
+        "ports": "港口",
+        "pipelines": "管線",
+        "energy": "能源",
+        "datacenters": "資料中心",
+        "airports": "機場",
+        "railways": "鐵路",
+        "telecoms": "電信",
+        "water": "水利",
+        "logistics": "物流",
+        "mining": "礦業",
+        "realEstate": "房地產",
+        "manufacturing": "製造業"
+      }
+    },
+    "prediction": {
+      "infoTooltip": "<strong>預測市場</strong> 真金白銀的預測市場：<ul><li>價格反映群眾的機率估計</li><li>交易量越高 = 信號越可靠</li><li>側重於地緣政治與時事</li></ul>來源：Polymarket (polymarket.com)"
+    },
+    "etfFlows": {
+      "unavailable": "ETF 數據暫時不可用",
+      "rateLimited": "ETF 數據暫時不可用 (頻率限制) — 即將重試",
+      "netFlow": "淨流量",
+      "estFlow": "預估流量",
+      "totalVol": "總成交量",
+      "etfs": "ETF 列表",
+      "netInflow": "淨流入",
+      "netOutflow": "淨流出",
+      "table": {
+        "ticker": "代碼",
+        "issuer": "發行商",
+        "estFlow": "預估流量",
+        "volume": "成交量",
+        "change": "變化"
+      }
+    },
+    "macroSignals": {
+      "overall": "整體評級",
+      "verdict": {
+        "buy": "買入",
+        "cash": "現金"
+      },
+      "bullish": "{{count}}/{{total}} 看漲",
+      "signals": {
+        "liquidity": "流動性",
+        "flow": "資金流",
+        "regime": "市場週期",
+        "btcTrend": "BTC 趨勢",
+        "hashRate": "算力",
+        "momentum": "動能",
+        "fearGreed": "恐懼與貪婪"
+      }
+    },
+    "panel": {
+      "showMethodologyInfo": "顯示方法論資訊",
+      "dragToResize": "拖曳以調整大小 (雙擊重置)",
+      "openSettings": "開啟設定"
+    },
+    "languageSelector": {
+      "selectLanguage": "選擇語言"
+    },
+    "serviceStatus": {
+      "checkingServices": "正在檢查服務狀態...",
+      "allOperational": "所有服務正常運作",
+      "ok": "正常",
+      "degraded": "效能下降",
+      "outage": "停機",
+      "backendUnavailable": "桌面版本地後端不可用，已切換至雲端 API。",
+      "desktopReadiness": "桌面版就緒度",
+      "acceptanceChecks": "驗收檢查：{{ready}}/{{total}} 就緒 · 金鑰功能 {{available}}/{{featureTotal}} 可用",
+      "nonParityFallbacks": "非對等回退方案 ({{count}})",
+      "categories": {
+        "all": "全部",
+        "cloud": "雲端",
+        "dev": "開發工具",
+        "comm": "通訊",
+        "ai": "AI",
+        "saas": "SaaS"
+      }
+    },
+    "verification": {
+      "title": "資訊核實清單",
+      "hint": "基於 Bellingcat 的 OSH 框架",
+      "verdicts": {
+        "verified": "已核實",
+        "likely": "極可能真實",
+        "uncertain": "不確定",
+        "unreliable": "不可靠"
+      },
+      "notesTitle": "核實備註",
+      "noNotes": "未新增備註",
+      "addNotePlaceholder": "新增核實備註...",
+      "add": "新增",
+      "resetChecklist": "重置清單",
+      "checks": {
+        "recency": "時間戳記已確認",
+        "geolocation": "地理位置已驗證",
+        "source": "原始來源已識別",
+        "crossref": "已與其他來源交叉比對",
+        "noAi": "無 AI 生成痕跡",
+        "noRecrop": "非舊影片剪輯/回收",
+        "metadata": "元數據已核實",
+        "context": "情境已確立"
+      }
+    },
+    "liveNews": {
+      "retry": "重試",
+      "notLive": "{{name}} 目前未在直播",
+      "cannotEmbed": "無法在此播放 {{name}} — 可能在您的區域受限 (錯誤碼 {{code}})",
+      "botCheck": "YouTube 要求登入以播放 {{name}}",
+      "signInToYouTube": "登入 YouTube",
+      "openOnYouTube": "在 YouTube 上開啟",
+      "manage": "管理頻道",
+      "addChannel": "新增頻道",
+      "remove": "移除",
+      "youtubeHandle": "YouTube 帳號 (例如 @Channel)",
+      "youtubeHandleOrUrl": "YouTube 帳號或網址",
+      "displayName": "顯示名稱 (選填)",
+      "openPanelSettings": "面板顯示設定",
+      "channelSettings": "頻道設定",
+      "save": "儲存",
+      "cancel": "取消",
+      "confirmDelete": "刪除此頻道？",
+      "confirmTitle": "確認",
+      "restoreDefaults": "恢復預設頻道",
+      "availableChannels": "可用頻道",
+      "noResults": "找不到符合 \"{{term}}\" 的頻道",
+      "customChannel": "自訂頻道",
+      "regionAll": "全部",
+      "regionNorthAmerica": "北美",
+      "regionEurope": "歐洲",
+      "regionLatinAmerica": "拉丁美洲",
+      "regionAsia": "亞洲",
+      "regionMiddleEast": "中東",
+      "regionAfrica": "非洲",
+      "regionOceania": "大洋洲",
+      "invalidHandle": "請輸入有效的 YouTube 帳號 (例如 @ChannelName)",
+      "channelNotFound": "找不到該 YouTube 頻道",
+      "verifying": "正在驗證…"
+    },
+    "map": {
+      "showMap": "顯示地圖",
+      "hideMap": "隱藏地圖"
+    }
+  },
+  "popups": {
+    "startDate": "開始日期",
+    "endDate": "結束日期",
+    "magnitude": "震級",
+    "depth": "深度",
+    "intensity": "烈度",
+    "type": "類型",
+    "status": "狀態",
+    "severity": "嚴重程度",
+    "location": "地點",
+    "coordinates": "經緯度",
+    "casualties": "傷亡",
+    "displaced": "人口流離失所",
+    "belligerents": "交戰方",
+    "keyDevelopments": "關鍵發展",
+    "unknown": "未知",
+    "source": "來源",
+    "target": "目標",
+    "events": "事件",
+    "impact": "影響",
+    "capacity": "容量",
+    "alerts": "活躍警報",
+    "updated": "更新於",
+    "common": {
+      "start": "開始",
+      "end": "結束",
+      "updated": "更新於"
+    },
+    "conflict": {
+      "title": "衝突區域"
+    },
+    "earthquake": {
+      "levels": {
+        "major": "強烈地震",
+        "moderate": "中度地震",
+        "minor": "輕微地震"
+      }
+    },
+    "base": {
+      "types": {
+        "us-nato": "美國/北約",
+        "china": "中國",
+        "russia": "俄羅斯"
+      }
+    },
+    "protest": {
+      "acledVerified": "ACLED (已核實)",
+      "gdelt": "GDELT",
+      "riots": "暴動",
+      "highSeverity": "高度嚴重"
+    },
+    "gpsJamming": {
+      "title": "GPS/GNSS 干擾",
+      "interference": "干擾程度",
+      "aircraftAffected": "受影響航空器",
+      "aircraftNormal": "正常航空器",
+      "h3Hex": "H3 網格代碼"
+    },
+    "flight": {
+      "groundStop": "停飛令 (Ground Stop)",
+      "groundDelay": "地面延誤計畫",
+      "departureDelay": "起飛延誤",
+      "arrivalDelay": "降落延誤",
+      "delaysReported": "有延誤報告",
+      "closure": "機場關閉",
+      "delays": "延誤",
+      "avgDelay": "平均延誤",
+      "cancelled": "已取消",
+      "sources": {
+        "faa": "FAA ASWS",
+        "eurocontrol": "Eurocontrol",
+        "computed": "系統計算"
+      },
+      "regions": {
+        "americas": "美洲",
+        "europe": "歐洲",
+        "apac": "亞太",
+        "mena": "中東",
+        "africa": "非洲"
+      }
+    },
+    "apt": {
+      "description": "具備國家級實力的進階持續性威脅 (APT) 組織。以針對關鍵基礎設施、政府及國防部門的精密網路行動著稱。"
+    },
+    "cyberThreat": {
+      "title": "網路威脅"
+    },
+    "nuclear": {
+      "types": {
+        "plant": "核電廠",
+        "enrichment": "濃縮設施",
+        "weapons": "武器中心",
+        "research": "研究中心"
+      },
+      "description": "監控中的核能設施。在地緣安全與防核擴散方面具備戰略重要性。"
+    },
+    "economic": {
+      "types": {
+        "exchange": "證券交易所",
+        "centralBank": "中央銀行",
+        "financialHub": "金融樞紐"
+      },
+      "closed": "已關閉"
+    },
+    "irradiator": {
+      "subtitle": "工業用伽馬輻照設施",
+      "description": "使用鈷-60或銫-137源的工業輻照設施，用於醫療器材消毒、食品保存或材料處理。來源：IAEA DIIF 數據庫。"
+    },
+    "pipeline": {
+      "title": "管線",
+      "types": {
+        "oil": "輸油管線",
+        "gas": "天然氣管線",
+        "products": "成品油管線"
+      },
+      "status": {
+        "operating": "營運中",
+        "construction": "建設中"
+      },
+      "description": "主要 {{type}} 基礎設施。狀態：{{status}}"
+    },
+    "pipelineStatusDesc": {
+      "operating": "目前正在運作並傳輸資源。",
+      "construction": "目前正在興建中。"
+    },
+    "cable": {
+      "fault": "故障",
+      "degraded": "效能下降",
+      "active": "活躍",
+      "major": "重大",
+      "cable": "電纜",
+      "subtitle": "海底光纖電纜",
+      "type": "海底電纜",
+      "advisory": "故障建議",
+      "repairDeployment": "維修部署",
+      "repairStatus": {
+        "onStation": "已抵達現場",
+        "enRoute": "前往途中"
+      },
+      "health": {
+        "evidence": "健康狀況證據"
+      },
+      "description": "承載國際網路流量的海底電信電纜。這些光纖電纜構成全球網路骨幹，傳輸超過 95% 的跨洲數據。"
+    },
+    "repairShip": {
+      "note": "維修船追蹤顯示正活躍部署至故障地點。",
+      "badge": "維修船",
+      "description": "維修船追蹤顯示正活躍部署以支援海底電纜修復。",
+      "status": {
+        "onStation": "已抵達現場",
+        "enRoute": "前往途中"
+      }
+    },
+    "strategic": "戰略級",
+    "verified": "已核實",
+    "sampledList": "顯示 {{count}} 個事件的抽樣列表。",
+    "reason": "原因",
+    "threat": "威脅",
+    "aka": "別名",
+    "sponsor": "贊助者",
+    "origin": "來源點",
+    "country": "國家",
+    "malware": "惡意軟體",
+    "lastSeen": "最後見於",
+    "open": "開啟",
+    "tradingHours": "交易時段",
+    "gamma": "伽馬",
+    "city": "城市",
+    "length": "長度",
+    "operator": "營運商",
+    "countries": "國家",
+    "waypoints": "航路點",
+    "repairEta": "預計修復時間",
+    "timeUnits": {
+      "m": "分",
+      "h": "時",
+      "d": "天"
+    },
+    "hotspot": {
+      "escalation": "升級評估",
+      "baseline": "基準線",
+      "score": "分數",
+      "trend": "趨勢",
+      "components": {
+        "news": "新聞",
+        "cii": "動盪指數",
+        "geo": "地理",
+        "military": "軍事"
+      },
+      "levels": {
+        "stable": "穩定",
+        "watch": "觀察",
+        "elevated": "提升",
+        "high": "高",
+        "critical": "危急"
+      }
+    },
+    "buttons": {
+      "track": "追蹤議題",
+      "details": "查看詳情"
+    },
+    "historicalContext": "歷史背景",
+    "lastMajorEvent": "上一次重大事件",
+    "precedents": "歷史先例",
+    "cyclicalPattern": "週期性模式",
+    "whyItMatters": "重要原因",
+    "keyEntities": "關鍵實體",
+    "relatedHeadlines": "相關標題",
+    "liveIntel": "即時情資",
+    "loadingNews": "正在載入全球新聞...",
+    "noCoverage": "近期無全球報導",
+    "time": "時間",
+    "area": "區域",
+    "expires": "過期",
+    "aisGapSpike": "AIS 信號斷點激增",
+    "chokepointCongestion": "關鍵瓶頸擁塞",
+    "darkening": "暗淡化 (信號丟失)",
+    "density": "密度",
+    "darkShips": "幽靈船 (關閉 AIS)",
+    "vesselCount": "船隻數量",
+    "window": "窗口期",
+    "region": "區域",
+    "fatalities": "死亡人數",
+    "actors": "參與者",
+    "near": "靠近",
+    "moreEvents": "更多事件",
+    "monitoring": "監控中",
+    "viewUSGS": "在 USGS 查看",
+    "expired": "已過期",
+    "timeAgo": {
+      "s": "{{count}} 秒前",
+      "m": "{{count}} 分鐘前",
+      "h": "{{count}} 小時前",
+      "d": "{{count}} 天前"
+    },
+    "cableAdvisory": {
+      "reported": "已報告",
+      "impact": "影響",
+      "eta": "預計時間"
+    },
+    "outage": {
+      "levels": {
+        "total": "全面斷網",
+        "major": "重大中斷",
+        "partial": "部分干擾",
+        "disruption": "服務受阻"
+      },
+      "reported": "已報告",
+      "categories": "類別",
+      "readReport": "閱讀完整報告"
+    },
+    "datacenter": {
+      "status": {
+        "existing": "營運中",
+        "planned": "計畫中",
+        "decommissioned": "已退役",
+        "unknown": "未知"
+      },
+      "gpuChipCount": "GPU/晶片數量",
+      "chipType": "晶片類型",
+      "power": "功耗",
+      "sector": "部門",
+      "attribution": "數據：Epoch AI GPU 集群",
+      "chips": "晶片",
+      "cluster": {
+        "title": "{{count}} 個資料中心",
+        "totalChips": "晶片總數",
+        "totalPower": "總功耗",
+        "operational": "營運中",
+        "planned": "計畫中",
+        "moreDataCenters": "+ 還有 {{count}} 個資料中心",
+        "sampledSites": "顯示 {{count}} 個站點的抽樣列表。"
+      }
+    },
+    "startupHub": {
+      "tiers": {
+        "mega": "超級中心",
+        "major": "主要中心",
+        "emerging": "新興中心",
+        "hub": "科技中心"
+      },
+      "unicorns": "獨角獸企業"
+    },
+    "cloudRegion": {
+      "provider": "服務商",
+      "availabilityZones": "可用區 (AZ)"
+    },
+    "techHQ": {
+      "types": {
+        "faang": "大科技公司 (Big Tech)",
+        "unicorn": "獨角獸",
+        "public": "上市公司",
+        "tech": "科技公司"
+      },
+      "marketCap": "市值",
+      "employees": "員工數"
+    },
+    "accelerator": {
+      "types": {
+        "accelerator": "加速器",
+        "incubator": "孵化器",
+        "studio": "新創工作室"
+      },
+      "founded": "創立於",
+      "notableAlumni": "著名校友企業"
+    },
+    "techEvent": {
+      "days": {
+        "today": "今天",
+        "tomorrow": "明天",
+        "inDays": "{{count}} 天後"
+      },
+      "date": "日期",
+      "moreInformation": "更多資訊"
+    },
+    "techHQCluster": {
+      "companiesCount": "{{count}} 間公司",
+      "bigTechCount": "{{count}} 間大科技公司",
+      "unicornsCount": "{{count}} 間獨角獸",
+      "publicCount": "{{count}} 間上市公司",
+      "sampled": "顯示 {{count}} 間公司的抽樣列表。"
+    },
+    "techEventCluster": {
+      "eventsCount": "{{count}} 場活動",
+      "upcomingWithin2Weeks": "未來 2 週內有 {{count}} 場",
+      "sampled": "顯示 {{count}} 場活動的抽樣列表。"
+    },
+    "militaryFlight": {
+      "types": {
+        "fighter": "戰鬥機",
+        "bomber": "轟炸機",
+        "transport": "運輸機",
+        "tanker": "加油機",
+        "awacs": "預警機 (AWACS/AEW)",
+        "reconnaissance": "偵察機",
+        "helicopter": "直升機",
+        "drone": "無人機 (UAV)",
+        "patrol": "巡邏機",
+        "specialOps": "特種作戰機",
+        "vip": "行政專機"
+      },
+      "altitude": "高度",
+      "ground": "地面",
+      "speed": "速度",
+      "heading": "航向",
+      "hexCode": "十六進位代碼 (HEX)",
+      "squawk": "應答機代碼 (Squawk)",
+      "attribution": "來源：OpenSky Network"
+    },
+    "militaryVessel": {
+      "aisDark": "AIS 關閉 (AIS DARK)",
+      "vessel": "船艦",
+      "speed": "速度",
+      "heading": "航向",
+      "mmsi": "MMSI 識別碼",
+      "hull": "舷號",
+      "region": "區域",
+      "strikeGroup": "打擊群",
+      "deploymentStatus": "狀態",
+      "usniIntel": "USNI 情資",
+      "usniSource": "來源：USNI News Fleet Tracker",
+      "approximatePosition": "概略位置 — 基於 USNI 週報，非實時 AIS。",
+      "darkDescription": "⚠ 船艦信號失蹤 - AIS 信號丟失。可能代表敏感行動。"
+    },
+    "militaryCluster": {
+      "flightActivity": {
+        "exercise": "軍事演習",
+        "patrol": "巡邏活動",
+        "transport": "運輸行動",
+        "unknown": "軍事活動"
+      },
+      "moreAircraft": "+ 還有 {{count}} 架飛機",
+      "aircraftCount": "{{count}} 架飛機",
+      "aircraft": "飛機",
+      "activity": "活動",
+      "primary": "主要",
+      "trackedAircraft": "追蹤中的飛機",
+      "vesselActivity": {
+        "exercise": "海軍演習",
+        "deployment": "海軍部署",
+        "patrol": "巡邏活動",
+        "transit": "艦隊過境",
+        "unknown": "海軍活動"
+      },
+      "moreVessels": "+ 還有 {{count}} 艘船艦",
+      "vesselsCount": "{{count}} 艘船艦",
+      "vessels": "船艦",
+      "trackedVessels": "追蹤中的船艦"
+    },
+    "naturalEvent": {
+      "closed": "已結束",
+      "active": "活躍中",
+      "reported": "已報告",
+      "viewOnSource": "在 {{source}} 查看",
+      "attribution": "數據：NASA EONET"
+    },
+    "port": {
+      "types": {
+        "container": "貨櫃港",
+        "oil": "油品碼頭",
+        "lng": "液化天然氣碼頭",
+        "naval": "軍港",
+        "mixed": "混合港",
+        "bulk": "散裝港"
+      },
+      "worldRank": "世界排名"
+    },
+    "spaceport": {
+      "status": {
+        "active": "活躍中",
+        "construction": "建設中",
+        "inactive": "不活躍"
+      },
+      "launchActivity": "發射活動",
+      "description": "戰略航太發射設施。發射頻率與軌道進入能力是關鍵地緣政治指標。"
+    },
+    "mineral": {
+      "status": {
+        "producing": "生產中",
+        "development": "開發中",
+        "exploration": "勘探中"
+      },
+      "projectSubtitle": "{{mineral}} 項目"
+    },
+    "stockExchange": {
+      "marketCap": "市值"
+    },
+    "financialCenter": {
+      "gfciRank": "GFCI 排名",
+      "specialties": "業務專長"
+    },
+    "centralBank": {
+      "currency": "貨幣"
+    },
+    "commodityHub": {
+      "commodities": "大宗商品"
+    },
+    "iranEvent": {
+      "relatedEvents": "相關事件"
+    },
+    "hotspotSubtexts": {
+      "conflict_zone": "衝突區域",
+      "dprk_watch": "北韓觀察",
+      "egypt_gis": "埃及/GIS 情資",
+      "energy_space": "能源/航太",
+      "financial_hub": "金融樞紐",
+      "gchq_mi6": "GCHQ/MI6 情資",
+      "greenland_intel": "格陵蘭情資",
+      "haiti_crisis": "海地危機",
+      "irgc_activity": "伊朗革命衛隊行動",
+      "insurgency_coups": "叛亂/政變",
+      "iraq_pmf": "伊拉克/PMF 行動",
+      "kremlin_activity": "克里姆林宮活動",
+      "lebanon_hezbollah": "黎巴嫩/真主黨",
+      "mossad_idf": "摩薩德/IDF 行動",
+      "nato_hq": "北約總部",
+      "pla_mss_activity": "共軍/國安部活動",
+      "pentagon_pizza_index": "五角大廈披薩指數",
+      "piracy_conflict": "海盜/衝突",
+      "qatar_al_udeid": "卡達/烏代德基地",
+      "saudi_gip_mbs": "沙烏地 GIP/MBS",
+      "strait_watch": "海峽觀察",
+      "syria_crisis": "敘利亞危機",
+      "tech_ai_hub": "科技/AI 樞紐",
+      "turkey_mit": "土耳其/MIT 情資",
+      "uae_ecsr": "阿聯/ECSR",
+      "venezuela_crisis": "委內瑞拉危機",
+      "yemen_houthis": "葉門/胡希武裝"
+    },
+    "geopoliticalBoundary": {
+      "title": "地緣政治邊界",
+      "established": "確立日期",
+      "dimensions": "維度",
+      "legalBasis": "法律依據",
+      "parties": "簽署方",
+      "types": {
+        "demilitarized": "非軍事區",
+        "ceasefire": "停火線",
+        "disputed": "爭議邊界",
+        "armistice": "停戰線"
+      }
+    }
+  },
+  "signals": {
+    "context": {
+      "prediction_leads_news": {
+        "whyItMatters": "預測市場通常在新聞發布前就已反應資訊 — 交易者可能提早掌握發展情況。",
+        "actionableInsight": "監控未來 1-6 小時內可能解釋市場波動的突發新聞。",
+        "confidenceNote": "若多個預測市場朝相同方向變動，信心度較高。"
+      },
+      "news_leads_markets": {
+        "whyItMatters": "新聞傳播速度超過市場反應速度 — 存在潛在的定價錯誤機會。",
+        "actionableInsight": "隨著演算法與交易者消化新聞，注意市場追趕反應。",
+        "confidenceNote": "若新聞來自第一線通訊社，信號較強。"
+      },
+      "silent_divergence": {
+        "whyItMatters": "市場在無明確新聞誘因下顯著波動 — 可能存在內線消息、演算法交易或未報導的發展。",
+        "actionableInsight": "調查替代數據源；稍後可能會有新聞解釋此波動。",
+        "confidenceNote": "由於原因不明，信心度較低 — 應視為早期預警而非確認情資。"
+      },
+      "velocity_spike": {
+        "whyItMatters": "故事在多個新聞源中迅速傳播 — 代表重要性增加，可能影響市場或政策。",
+        "actionableInsight": "此話題值得立即關注；預期會有官方聲明或市場反應。",
+        "confidenceNote": "來源越多信心度越高；檢查其中是否包含第一線來源。"
+      },
+      "keyword_spike": {
+        "whyItMatters": "某個詞彙出現頻率顯著高於基準線，預示有事件正在醖釀。",
+        "actionableInsight": "審閱相關標題與 AI 摘要，並將其與國家動盪度及市場波動進行關聯。",
+        "confidenceNote": "信心度隨基準倍數增加與來源多樣性提高而上升。"
+      },
+      "convergence": {
+        "whyItMatters": "多個獨立來源證實同一事件 — 交叉驗證增加了準確可能性。",
+        "actionableInsight": "將此視為高信心度情資；多方驗證降低了誤報風險。",
+        "confidenceNote": "當通訊社、政府與情資專家口徑一致時，信心度極高。"
+      },
+      "triangulation": {
+        "whyItMatters": "「權威三角」(通訊社、政府、情資專家) 達成共識 — 這是重大新聞確認的金標竿。",
+        "actionableInsight": "這是可執行的情資；預期市場/政策反應即將到來。",
+        "confidenceNote": "系統中信心度最高的信號 — 多方權威來源一致認同。"
+      },
+      "flow_drop": {
+        "whyItMatters": "偵測到實體商品供應中斷 — 供應限制通常先於價格飆升。",
+        "actionableInsight": "監控能源商品價格；評估供應鏈曝險。",
+        "confidenceNote": "信心度取決於中斷持續時間與替代供應可用性。"
+      },
+      "flow_price_divergence": {
+        "whyItMatters": "供應中斷新聞尚未反映在商品價格上 — 潛在的資訊優勢。",
+        "actionableInsight": "市場反應遲鈍，或者中斷情況不如報導所言嚴重。",
+        "confidenceNote": "中等信心度 — 市場獲取的資訊有時比新聞報導更準確。"
+      },
+      "geo_convergence": {
+        "whyItMatters": "多個新聞事件聚集在同一地理位置 — 可能代表衝突升級或協同行動。",
+        "actionableInsight": "提高該區域的監控優先級；若有數據請關聯衛星/AIS 數據。",
+        "confidenceNote": "若事件橫跨多種來源類型與時間段，信心度較高。"
+      },
+      "explained_market_move": {
+        "whyItMatters": "市場波動具備明確的新聞觸發因素 — 無需猜測，價格反映已知資訊。",
+        "actionableInsight": "理解推動波動的敘事；評估反應是否過度或適中。",
+        "confidenceNote": "高信心度 — 新聞與價格變動呈正相關。"
+      },
+      "hotspot_escalation": {
+        "whyItMatters": "根據新聞活動、國家動盪、地理匯聚與軍事部署，地緣政治熱點顯示顯著升級。",
+        "actionableInsight": "提高監控優先級；評估對基礎設施、市場與區域穩定的下游影響。",
+        "confidenceNote": "由多方數據加權計算：新聞 (35%)、國家動盪 (25%)、地理匯聚 (25%)、軍事活動 (15%)。"
+      },
+      "sector_cascade": {
+        "whyItMatters": "市場波動正擴散至相關產業 — 顯示對某個誘發事件的系統性反應。",
+        "actionableInsight": "識別核心誘因；評估相關資產的曝險。",
+        "confidenceNote": "當多個產業以相似速度與方向變動時，信心度較高。"
+      },
+      "military_surge": {
+        "whyItMatters": "軍事運輸活動顯著高於基準線 — 預示潛在的部署、人道救援或武力展示。",
+        "actionableInsight": "關聯區域新聞；評估鄰近基地活動與海軍動向。",
+        "confidenceNote": "活動持續數小時且機型多樣時信心度較高。"
+      },
+      "fallback": {
+        "whyItMatters": "偵測到信號。",
+        "actionableInsight": "監控後續發展。",
+        "confidenceNote": "標準信心度。"
+      }
+    }
+  },
+  "alerts": {
+    "instabilityRising": "{{country}} 動盪升溫",
+    "instabilityFalling": "{{country}} 動盪降溫",
+    "indexRose": "動盪指數由 {{from}} 升至 {{to}} ({{change}})。主因：{{driver}}",
+    "indexFell": "動盪指數由 {{from}} 降至 {{to}} ({{change}})。主因：{{driver}}",
+    "geoAlert": "地理警報：{{location}}",
+    "cascadeAlert": "設施連鎖影響警報",
+    "infraAlert": "基礎設施警報：{{name}}",
+    "countriesAffected": "{{count}} 個國家受影響，最高影響：{{impact}}",
+    "alert": "警報：{{location}}",
+    "multipleRegions": "多個區域",
+    "trending": "「{{term}}」熱搜中 — {{hours}} 小時內提及 {{count}} 次",
+    "eventsDetected": "區域內偵測到 {{count}} 起事件 (緯度 {{lat}}°, 經度 {{lon}}°)"
+  },
+  "intel": {
+    "topics": {
+      "military": {
+        "name": "軍事活動",
+        "description": "軍事演習、部署與行動"
+      },
+      "cyber": {
+        "name": "網路威脅",
+        "description": "網路攻擊、勒索軟體與數位威脅"
+      },
+      "nuclear": {
+        "name": "核能議題",
+        "description": "核計畫、IAEA 視察與擴散風險"
+      },
+      "sanctions": {
+        "name": "經濟制裁",
+        "description": "經濟制裁與貿易限制"
+      },
+      "intelligence": {
+        "name": "情資行動",
+        "description": "間諜活動、情資搜集與監視"
+      },
+      "maritime": {
+        "name": "海事安全",
+        "description": "海軍行動、海事瓶頸與航道安全"
+      }
+    }
+  },
+  "common": {
+    "loading": "載入中...",
+    "error": "錯誤",
+    "noData": "無可用數據",
+    "noDataAvailable": "無可用數據",
+    "updated": "剛剛更新",
+    "ago": "{{time}} 前",
+    "retrying": "重試中...",
+    "failedToLoad": "載入數據失敗",
+    "noDataShort": "無數據",
+    "upstreamUnavailable": "上游 API 不可用 — 將自動重試",
+    "loadingUcdpEvents": "正在載入武裝衝突事件",
+    "loadingStablecoins": "正在載入穩定幣數據...",
+    "scanningThermalData": "正在掃描熱能數據",
+    "calculatingExposure": "正在計算曝險範圍",
+    "computingSignals": "正在計算信號...",
+    "loadingEtfData": "正在載入 ETF 數據...",
+    "loadingGiving": "正在載入全球捐贈數據",
+    "loadingDisplacement": "正在載入流離失所數據",
+    "loadingClimateData": "正在載入氣候數據",
+    "failedTechReadiness": "無法載入科技就緒數據",
+    "failedRiskOverview": "無法計算風險概覽",
+    "failedPredictions": "無法載入預測數據",
+    "failedCII": "無法計算動盪指數 (CII)",
+    "failedDependencyGraph": "無法建立依賴圖譜",
+    "failedIntelFeed": "無法載入情資饋送",
+    "failedMarketData": "無法載入市場數據",
+    "failedSectorData": "無法載入板塊數據",
+    "failedCommodities": "無法載入大宗商品數據",
+    "failedCryptoData": "無法載入加密貨幣數據",
+    "rateLimitedMarket": "市場數據暫時不可用 (頻率限制) — 即將重試",
+    "failedClusterNews": "新聞聚類失敗",
+    "noNewsAvailable": "無可用新聞",
+    "noActiveTechHubs": "無活躍科技中心",
+    "noActiveGeoHubs": "無活躍地緣政治樞紐",
+    "allSourcesDisabled": "所有來源已禁用",
+    "allIntelSourcesDisabled": "所有情資來源已禁用",
+    "noEventsInCategory": "此類別下無事件",
+    "exportCsv": "匯出 CSV",
+    "exportJson": "匯出 JSON",
+    "exportData": "匯出數據",
+    "selectAll": "全選",
+    "selectNone": "全不選",
+    "unrest": "動盪",
+    "conflict": "衝突",
+    "security": "安全",
+    "information": "資訊",
+    "shareStory": "分享故事",
+    "exportImage": "匯出圖片",
+    "exportPdf": "匯出 PDF",
+    "new": "新",
+    "live": "直播",
+    "cached": "已存快取",
+    "unavailable": "不可用",
+    "close": "關閉",
+    "currentVariant": "(目前選取)",
+    "retry": "重試",
+    "refresh": "重新整理",
+    "all": "全部"
+  }
+}
